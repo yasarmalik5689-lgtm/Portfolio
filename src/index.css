@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.intro-hero-text {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  /* Scales fluidly from 3.5rem on mobile up to 14vw across desktop */
+  font-size: clamp(3.5rem, 14vw, 15rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+
+  /* Layered drop shadow + subtle glow */
+  text-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.85),
+    0 0 60px rgba(255, 255, 255, 0.25);
+
+  /* Extra vertical breathing room so tall letters & shadows don't clip */
+  padding: 0.15em 0.05em;
+}
