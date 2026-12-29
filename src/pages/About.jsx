@@ -141,7 +141,7 @@ const About = () => {
             I'm expanding my technical stack through hands-on builds and
             training on the{' '}
             <span className="text-white font-medium">
-              Haris & Co Academy (HACA LMS)
+              Haris & Co Academy (HACA)
             </span>{' '}
             platform, where I completed coursework and shipped an approved Task
             Manager project. I work across HTML, CSS, JavaScript, React, Python,
